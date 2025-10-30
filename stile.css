@@ -1,0 +1,5 @@
+.sheet{
+    display: grid;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: 15% 20% 25% 40%;
+}
